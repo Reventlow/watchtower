@@ -1,7 +1,7 @@
 # Requirements generated from pyproject.toml
 # For production deployments, consider pinning exact versions
 
-Django>=5.0,<6.0
+Django==5.2.20
 python-decouple>=3.8
 django-htmx>=1.17
 djangorestframework>=3.14
